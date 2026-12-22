@@ -1,19 +1,37 @@
 # Jobs
-# VP of Global Communications
-- company: Springfield International Human Rights Outreach
-  position: VP of Global Communications
-  duration: Oct, 2013 &mdash; Present
-  summary: Write about your core competencies in one or two sentences describing your position. If you held the position for a long time, it could be a longer section, including a couple bullet points	<ul class="resume-item-list"><li>A project you are proud of</li><li>Another awesome project</li><li>or a team or department you worked with</li></ul>
+- company: BMW AG
+  position: Software Architect
+  duration: 2022 – Present
+  summary: |
+    Lead engineer in the video and accelerated computing platform team,
+    responsible for specifications, integration, testing and benchmarking
+    of autonomous driving software. Day-to-day work spans ISP, GPU and
+    NSP drivers, load balancing, scheduling, resource partitioning and
+    monitoring on ARM64 SoCs, in compliance with ISO 26262.
 
-# Director of Digital Stratgy
-- company: United Nations Human Rights Council
-  position: Director of Digital Strategy
-  duration:  Jun, 2010 &mdash; Sept, 2013
-  summary: If your stint was shorter, feel free to be brief and just call out the most meaningful points of your role. Be concise, and be meaninful. The person reading just needs enough to want to talk to you more about your experience.
+- company: BMW Car IT GmbH
+  position: Development Specialist
+  duration: 2017 – 2022
+  summary: |
+    Developed modular multithreaded embedded Linux services in C++ for
+    infotainment ECUs, working across Yocto Linux and RTOS/microkernel
+    stacks. Hands-on with BSPs, bootloaders and device drivers, and
+    implemented real-time voice-detection algorithms to support automated
+    audio-stack testing.
 
+- company: Independent Software Consultant
+  position: Signal Processing & SDR Consultant
+  duration: 2016 – 2017
+  summary: |
+    Built software-defined radio applications for a Canadian client,
+    implementing I/Q modulation and demodulation in C++ with Liquid SDR
+    and GNU Radio, and a Python spectrum-sensing application for UAV
+    detection using USRP hardware.
 
-# Communications Coordinator
-- company: Springfield Women & Children's Center
-  position: Communications Coordinator
-  duration:   Jun, 2008  &mdash; May, 2010
-  summary: Led communication efforts across digital and traditional media channels for marketing and public relations, internal communication strategies, and coordinated support programs for the recipients of the center's services.
+- company: FireEye (now Trellix)
+  position: Software Developer
+  duration: 2015 – 2016
+  summary: |
+    Worked in operating-systems R&D on system-level C++ and Linux
+    device-driver debugging, contributing to virtual-machine-monitor
+    components on x86 vPro platforms.

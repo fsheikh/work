@@ -1,16 +1,32 @@
 # Projects
 # uncomment the urls if you wish to display them, and add your own URL
 
-# jazznotes.io
-- project: jazznotes.io
-  role: Founder & Primary Developer
-  duration: 2012 &mdash; Present
-  # url: "#"
-  description: Jazz Notes is an open source node/ember app that helps you keep track of your music compositions and new ideas.
+- project: Paravirtualized OS on ARM
+  role: Lead Engineer
+  duration: Mentor Graphics (now Siemens)
+  description: |
+    Developed a paravirtualized operating-system solution using ARM
+    Virtualization Extensions and ARM TrustZone, enabling a general-purpose
+    OS and an RTOS to coexist in isolated partitions for automotive use cases.
 
-# Springfield Community Outreach Group
-- project: Springfield Community Outreach Group
-  role: Co-Founder & Organizer
-  duration: 2007 &mdash; Present
-  # url: "#"
-  description: SCOG is a local monthly meetup in Springfield where we share opportunities to volunteer in the community and organize support for families and neighborhoods in need of assistance that the community can provide.
+- project: ARM SIMD Math, Signal & Image Library
+  role: Developer
+  duration: Mentor Graphics (now Siemens)
+  description: |
+    Wrote ARM SIMD (NEON) extensions for a math, signal and image processing
+    library to accelerate compute-intensive workloads on ARM Cortex-A
+    processors.
+
+- project: Freescale AltiVec Math, Signal & Image Library
+  role: Developer
+  description: |
+    Built a high-performance math, signal and image processing library for
+    Freescale processors using the AltiVec instruction set, bridging embedded
+    software engineering with high-performance computing.
+
+- project: SDR & Cognitive Radio Signal Processing
+  role: Researcher
+  description: |
+    Developed multirate sample-rate conversion techniques for software-defined
+    radio front-ends, including polyphase DFT filter banks and spectrum
+    sensing for cognitive radio applications.
