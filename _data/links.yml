@@ -1,3 +1,21 @@
-# links
-- url: "#"
-  description: TBA
+# Publications
+- url: "https://www.embedded.com/device-tree-partitioning-for-multicore-multi-os-embedded-software-designs/"
+  description: 'F. Sheikh, "Device tree partitioning for multicore, multi-OS embedded software designs," <em>embedded.com</em>, 2014.'
+- url: "https://doi.org/10.1109/HPEC.2012.6408682"
+  description: 'S. Seefeld, F. Sheikh and B. Moses, "A MATLAB-to-target development workflow using Sourcery VSIPL++," <em>2012 IEEE Conference on High Performance Extreme Computing</em>, 2012, pp. 1-6. <strong>(Best paper award)</strong>'
+- url: "https://doi.org/10.1016/j.dsp.2009.04.014"
+  description: 'F. Sheikh and S. Masud, "Sample rate conversion filter design for multi-standard software radios," <em>Digital Signal Processing</em>, vol. 20, no. 1, 2010, pp. 3-12.'
+- url: "https://www.embedded.com/booting-an-rtos-on-symmetric-multiprocessors/"
+  description: 'F. Sheikh, I. Ahmad and D. Driscoll, "Booting an RTOS on symmetric multiprocessors," <em>embedded.com</em>, 2010.'
+- url: "https://doi.org/10.1049/iet-spr:20070221"
+  description: 'F. Sheikh, S. Masud and B. Bing, "Harmonic power detection in wideband cognitive radios," <em>IET Signal Processing</em>, vol. 3, no. 1, 2009, pp. 40-50.'
+- url: "https://doi.org/10.1016/j.micpro.2008.10.002"
+  description: 'F. Sheikh, S. Masud and R. Ahmed, "Superscalar Architecture Design for High Performance DSP Operations," <em>Microprocessors and Microsystems</em>, vol. 33, no. 2, 2009, pp. 154-160.'
+- url: "https://doi.org/10.1109/ccnc08.2007.224"
+  description: 'F. Sheikh and B. Bing, "Cognitive Spectrum Sensing and Detection Using Polyphase DFT Filter Banks," <em>2008 5th IEEE Consumer Communications and Networking Conference</em>, 2008, pp. 973-977.'
+- url: "https://doi.org/10.1109/ICASSP.2007.366239"
+  description: 'F. Sheikh and S. Masud, "Efficient Sample Rate Conversion for Multi-Standard Software Defined Radios," <em>2007 IEEE International Conference on Acoustics, Speech and Signal Processing</em>, vol. 2, 2007, pp. II-329-II-332.'
+- url: "https://doi.org/10.1109/ISCAS.2007.378753"
+  description: 'F. Sheikh and S. Masud, "Improved Factorization for Sample Rate Conversion In Software Defined Radios," <em>2007 IEEE International Symposium on Circuits and Systems</em>, 2007, pp. 2526-2529.'
+- url: "https://doi.org/10.1109/SIPS.2005.1579838"
+  description: 'F. Sheikh, S. Masud and A. Loan, "Programmable IF architecture for multi-standard software defined radios," <em>IEEE Workshop on Signal Processing Systems Design and Implementation</em>, 2005, pp. 54-58.'

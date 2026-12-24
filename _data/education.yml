@@ -1,15 +1,34 @@
-# Degree
-- uni: Georgia Institute of Technology
-  degree: PhD, Digital Signal Processing
-  year: ""
+# Degree(s)
+- uni: Lahore University of Management Sciences
+  degree: PhD, Computer Engineering
+  year: "2003-2009"
+  url: http://prr.hec.gov.pk/jspui/bitstream/123456789/2059/1/704S.pdf
   summary: |
     Dissertation on multirate signal processing techniques for sample-rate
-    conversion on software-defined radio front-ends. Research conducted at
-    Georgia Tech.
+    conversion on software-defined radios and wideband sensing for cognitive radios.
 
-- uni: ""
-  degree: ""
-  year: ""
+- uni: "Georgia Institute of Technology"
+  degree: "Visiting Researcher"
+  year: "2007"
   summary: |
-    Add your remaining degrees here (MSc / BSc) from the CV, with
-    institution, year, and a one-line summary.
+    Research fellow within Electrical and Computer Engineering department at Georgia Tech. Investigated
+    multi-rate signal processing techniques for opportunistic spectrum access within the domain
+    of cognitive wireless regional aread networks.
+
+- uni: "University of Engineering and Technology, Lahore"
+  degree: "BSc, Electrical Engineering"
+  year: "1999-2003"
+  summary: |
+    Focused on electrical engineering fundamentals with specialization in computer engineering
+
+# Academic Works
+- uni: Information Technology University, Lahore
+  degree: "Visiting Faculty"
+  year: "2015"
+  summary: |
+    Taught Microprocessor and Assembly Language to junior year students. Introduced x86 and ARM assembly language for developing and debugging simple programs.
+- uni: Lahore University of Management Sciences
+  degree: "Adjunct Assistant Professor"
+  year: "2016"
+  summary: |
+    Taught Digital Signal Processing to senior year students. The course introduced fundamental signal processing concepts with lab exercises used for reinforcement.

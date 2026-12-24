@@ -1,32 +1,34 @@
 # Projects
-# uncomment the urls if you wish to display them, and add your own URL
 
-- project: Paravirtualized OS on ARM
-  role: Lead Engineer
-  duration: Mentor Graphics (now Siemens)
+- project: Loopback device IOCTL support in valgrind
+  role: Open Source Contributor
+  duration: 2022-2023
+  url: https://repo.or.cz/valgrind.git/commit/cb7adf4a9eaa06951afd8a066df3da6fcc095e5b
   description: |
-    Developed a paravirtualized operating-system solution using ARM
-    Virtualization Extensions and ARM TrustZone, enabling a general-purpose
-    OS and an RTOS to coexist in isolated partitions for automotive use cases.
+    Provided a patch to add loopback device IOCTL support for Linux programs. The patch was
+    accepted into the mainline Valgrind version 3.21.0
 
-- project: ARM SIMD Math, Signal & Image Library
-  role: Developer
-  duration: Mentor Graphics (now Siemens)
+- project: Signal processing for wireless communications
+  role: Freelancer
+  duration: 2018-2021
+  url: https://github.com/jgaeddert/liquid-dsp/pulls?q=is%3Apr+author%3Afsheikh
   description: |
-    Wrote ARM SIMD (NEON) extensions for a math, signal and image processing
-    library to accelerate compute-intensive workloads on ARM Cortex-A
-    processors.
+    Based on an embedded C signal processing library (Liquid SDR) wrote an IEC and ANSI S1.4
+    complaint sound level meter. Also found and investigated multiple bugs in the library which found
+    their way into the mainline library.
 
-- project: Freescale AltiVec Math, Signal & Image Library
-  role: Developer
+- project: Python based GUID partition table parser
+  role: Open Source Contributor
+  duration: 2019
+  url: https://github.com/pvachon/pygpt/pulls?q=is%3Apr+author%3Afsheikh
   description: |
-    Built a high-performance math, signal and image processing library for
-    Freescale processors using the AltiVec instruction set, bridging embedded
-    software engineering with high-performance computing.
+    Enhanced a Python tool for extracting GUID partition table (GPT) information, adding new GUIDs and improving usability features
 
-- project: SDR & Cognitive Radio Signal Processing
+- project: Genre classification for South Asian music
   role: Researcher
+  duration: 2022-2025
+  url: https://github.com/fsheikh/QawwalRang/pull/6
   description: |
-    Developed multirate sample-rate conversion techniques for software-defined
-    radio front-ends, including polyphase DFT filter banks and spectrum
-    sensing for cognitive radio applications.
+    Developed a dataset for Qawwali music, wrote a rules based classification algorithm that measures
+    similarity between Qawwali and well known western music genres. Then used an AI classifier to
+    distinguish Qawwali from other South Asian music genres.

@@ -1,6 +1,30 @@
 # Skills
+- skill: Technology
+  items:
+    - skill: Virtualization
+      description: x86, ARM virtualization extensions, paravirtualization, virtio, QEMU
+    - skill: Hardware Acceleration
+      description: GPU, DSP, DMA backed custom computer vision and video accelerators
+    - skill: Build systems
+      description: Bazel, CMake, GNU Make
 - skill: Programming
-  description: C, C++, Java, Python, Assembly Language x86/ARM
+  items:
+    - skill: General Puprose
+      description: C, C++, Java, Python, Assembly Language x86/ARM
+    - skill: High Performance Computing
+      description: SIMD programming (x86 AVX, ARM NEON, Freescale Altivec), GPU (OpenCL, CUDA), DSP (ONNX)
 # Standards
 - skill: Standards
-  description: ISO 26262, IEEE 802.22
+  items:
+    - skill: Automotive
+      description: ISO 26262, ISO 8800, ISO 25119, ISO 14299, SOME/IP
+    - skill: Wireless Standards
+      description: IEEE 802.11b, IEEE 802.22
+    - skill: Video
+      description: MIPI-CSI, GMSL, ASA-ML, H264/H265
+- skill: Writing
+  items:
+    - skill: Technical Writing
+      description: Research papers, conference presentations, and technical documentation
+    - skill: Blogging
+      description: Maintaining a multilingual <a href="https://fsheikh.github.io/deurdu/">portal</a> covering culture, literature, politics and technolgoy.

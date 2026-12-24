@@ -19,15 +19,6 @@
     implemented real-time voice-detection algorithms to support automated
     audio-stack testing.
 
-- company: Independent Software Consultant
-  position: Signal Processing & SDR Consultant
-  duration: 2016 – 2017
-  summary: |
-    Built software-defined radio applications for a Canadian client,
-    implementing I/Q modulation and demodulation in C++ with Liquid SDR
-    and GNU Radio, and a Python spectrum-sensing application for UAV
-    detection using USRP hardware.
-
 - company: FireEye (now Trellix)
   position: Software Developer
   duration: 2015 – 2016
@@ -35,3 +26,14 @@
     Worked in operating-systems R&D on system-level C++ and Linux
     device-driver debugging, contributing to virtual-machine-monitor
     components on x86 vPro platforms.
+
+- company: Mentor Graphics (now Siemens)
+  position: Staff Engineer
+  duration: 2007 – 2015
+  summary: |
+    Lead engineer in a team spread across geographical boundaries, responsible for
+    delivering embedded virtualization solutions for automotive software combining ECU
+    functionality such as in-vehicle infotainment and advanced drivers assistance. As a software engineer
+    co-developed optimized math, signal and image processing; these libraries are
+    for embedded high performance computing machines including heterogeneous multicore 
+    platforms like GPGPUs, and SIMD vector architectures.

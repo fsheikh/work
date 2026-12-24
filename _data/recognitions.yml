@@ -2,9 +2,19 @@
 - award: Best Paper Finalist
   organization: IEEE International conference on Acoustics, Speech and Signal Processing
   year: 2007
-  summary: Efficient sample rate conversion for multi-standard software radios 
+  summary: Conference travel grant to present the full paper in person
 
 - award: Best Paper Award
   organization: IEEE High Performance Extreme Computing Conference 
   year: 2012
-  summary: A MATLAB-to-target development workflow using Sourcery VSIPL++
+  summary: Co-authored a paper which won best paper award at the conference.
+
+- award: Travel Grant
+  organization: BMW Car IT GmbH
+  year: 2019
+  summary: Partial funding for attending ISMIR hosted at TU Delft
+
+- award: Silver Medal
+  organization: Lahore University of Management Sciences
+  year: 2003
+  summary: Awarded for outstanding academic performance in the graduate computer engineering program.
