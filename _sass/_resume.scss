@@ -142,13 +142,13 @@
     margin: 0 0 .75rem;
     font-size: 1.5rem;
     letter-spacing: -.05rem;
-    line-height: 1;
+    line-height: 1.2;
   }
 
   .resume-item-details {
     font-size: 1.125rem;
     margin: 0 0 .75rem;
-    line-height: 1;
+    line-height: 1.25;
 
     &.award-title {
       font-size: 1rem;
@@ -172,6 +172,22 @@
   }
 
   .resume-item-copy { margin: .75rem 0 0; }
+}
+
+// two-column section grid; a lone last section is centered
+.content-sections {
+  @media screen and (min-width: 800px) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    align-items: start;
+
+    .content-section:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: calc(50% - 1.5rem);
+    }
+  }
 }
 
 // footer styles
@@ -199,6 +215,7 @@
 @media print {
   .no-print { display: none !important }
   .print-only { display: block !important }
+  .content-sections { display: block; }
   body { font-size: 12px; line-height: 1rem; }
   .page-header { padding: 1rem 0 .2rem;
     .header-name {
